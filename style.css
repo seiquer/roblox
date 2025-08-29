@@ -1,0 +1,140 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.bloque {
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+}
+
+.bloque1 {
+  background: #000000;
+  padding: 0;
+}
+
+.bloque1 img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bloque2 {
+  background: #000000;
+}
+
+.bloque2 {
+  background: #000000;
+}
+
+.registro-form {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.registro-form input {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  min-width: 250px;
+  font-size: 1rem;
+}
+
+.registro-form button {
+  padding: 10px 20px;
+  background: #ffcc00;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.registro-form button:hover {
+  background: #ffaa00;
+}
+
+.bloque2 small {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .registro-form {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.bloque3 {
+  background: #000000;
+}
+
+#countdown {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+#countdown .time {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 10px 15px;
+  margin: 0 5px;
+  border-radius: 8px;
+}
+
+.sub-text {
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+.bloque4 {
+  background: #000000;
+  text-align: left;
+  margin: auto;
+}
+
+.bloque4 details {
+  background: rgba(255, 255, 255, 0.1);
+  margin: 10px 0;
+  padding: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.bloque4 summary {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+footer {
+  background: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .bloque {
+    padding: 20px 10px;
+  }
+  #countdown {
+    font-size: 1.5rem;
+  }
+}
+.bloque2xq{
+
+  background-color: #000000;
+  text-align: center;
+  color: white;
+  margin: 0%;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}

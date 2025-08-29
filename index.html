@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page ROBLOX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="bloque bloque1">
+  <picture>
+  <source media="(min-width: 768px)" srcset="roblox-horizontal.png">
+  <img  class="banner" src="Un-universo-de-juegos-te-espera.png">
+</picture>
+  </div>
+<div class="bloque2xq">
+<h2>Roblox Multiverso Perdido</h2>
+<p>Roblox es una plataforma de juegos en línea donde los usuarios pueden crear, compartir y jugar experiencias interactivas creadas por la comunidad, disponibles en múltiples dispositivos.</p>
+</div>
+  <div class="bloque bloque2">
+  <h2>¡Unite a la comunidad ROBLOX!</h2>
+  <p>Registrate gratis y recibí novedades, eventos y recompensas exclusivas.</p>
+  
+  <form class="registro-form">
+    <input type="email" placeholder="Ingresá tu correo" required>
+    <button type="submit">Registrarme</button>
+  </form>
+  
+  <small>Prometemos no hacer spam, solo contenido épico.</small>
+</div>
+
+  <div class="bloque bloque3">
+    <h2>Cuenta regresiva para nuestro evento especial</h2>
+    <p id="countdown"></p>
+    <p class="sub-text">¡No te lo pierdas! Grandes sorpresas y regalos exclusivos para los participantes.</p>
+  </div>
+
+  <div class="bloque bloque4">
+    <h2>Preguntas Frecuentes</h2>
+    <details>
+      <summary>¿Cuánto dura el evento?</summary>
+      <p>El Multiverso Perdido dura tres semanas, con una nueva dimensión desbloqueada cada siete días.</p>
+    </details>
+    <details>
+      <summary>¿Cómo consigo Cristales Multiversales?</summary>
+      <p>Se obtienen completando misiones diarias, superando desafíos de cada dimensión y participando en batallas contra jefes multiversales.</p>
+    </details>
+    <details>
+      <summary>¿Qué pasa con los Cristales que no use?</summary>
+      <p>Al finalizar el evento, todos los Cristales Multiversales no gastados se transformarán en un objeto cosmético conmemorativo exclusivo.</p>
+    </details>
+  </div>
+
+  <footer>
+    <p>ROBLOX Page &copy; 2025 | HILDEBRANDT Matias & SANTOS Dante</p>
+  </footer>
+
+  <script>
+    const countdown = document.getElementById("countdown");
+    const eventDate = new Date("Dec 31, 2025 23:59:59").getTime();
+
+    setInterval(function() {
+      const now = new Date().getTime();
+      const distance = eventDate - now;
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      countdown.innerHTML = `<span class="time">${days}d</span> <span class="time">${hours}h</span> <span class="time">${minutes}m</span> <span class="time">${seconds}s</span>`;
+
+      if (distance < 0) {
+        countdown.innerHTML = "¡El evento ha comenzado!";
+      }
+    }, 1000);
+  </script>
+
+</body>
+</html>
